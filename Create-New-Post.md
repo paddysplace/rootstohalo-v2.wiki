@@ -18,7 +18,8 @@ Categories:  _category of your post, e.g personal, stars, tarot, jupiter etc_<br
 ---<br>
 <br>
 _type you post here as normal_<br>
-
+<br>
+Scroll to the bottom of the page.<br>
 Name your new in the following way:<br>
 YYYY-MM-DD-then-whatever-you-want-to-call-this-post.md
 <br><br>
