@@ -1,5 +1,12 @@
-Welcome to the rootstohalo-v2 wiki!
+To create a new post do the following:
 
+Make sure you are in this folder:<br>
+
+[/_posts](https://github.com/paddysplace/rootstohalo-v2/tree/master/_posts)
+<br><br>
+By clicking the shortcut in the folder named 'Zara Blog' in the chrome toolbar and clicking the saved link<br>
+<br>
+Click the button marked Add File on the right and choose Create New File<br>
 Cut, Paste the following for any new post: (_including the dashes_)
 
 ---<br>
