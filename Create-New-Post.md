@@ -2,6 +2,7 @@ To create a new post do the following:
 
 Make sure you are in this folder:<br>
 
+
 [/_posts](https://github.com/paddysplace/rootstohalo-v2/tree/master/_posts)
 <br><br>
 By clicking the shortcut in the folder named 'Zara Blog' in the chrome toolbar and clicking the saved link<br>
